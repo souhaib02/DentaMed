@@ -1,0 +1,6 @@
+{
+  "name": "DentaMed Tunisie — Gestion de Cabinet Dentaire",
+  "description": "Application complète et hors connexion de gestion de cabinet dentaire adaptée au marché tunisien : dossiers patients, odontogramme FDI, actes médicaux, agenda, facturation en DT, stock et administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
