@@ -32,7 +32,7 @@ async function startServer(): Promise<void> {
       server: {
         middlewareMode: true,
         ws: { server: httpServer },
-        hmr: process.env.DISABLE_HMR === 'true' ? false : { server: httpServer },
+        hmr: process.env.DISABLE_HMR === 'true' ? false : true,
       },
       appType: 'spa',
     });
